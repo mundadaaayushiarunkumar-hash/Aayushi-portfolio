@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="720" viewBox="0 0 960 720" role="img" aria-label="SUMWHERE spending insights app project preview">
+
+<rect width="960" height="720" fill="#CDEFDC"/>
+<circle cx="815" cy="110" r="195" fill="#B9E4C9"/>
+<circle cx="115" cy="605" r="245" fill="#B8E2C5"/>
+<text x="78" y="145" font-family="Arial,Helvetica,sans-serif" font-size="84" font-weight="700" letter-spacing="-5" fill="#173F2C">sumwhere.</text>
+<text x="83" y="184" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#315E48">See where it adds up.</text>
+<g transform="translate(130 252) rotate(-9 195 215)">
+<rect width="350" height="424" rx="35" fill="#143F2D"/>
+<rect x="13" y="13" width="324" height="398" rx="25" fill="#FCFFFC"/>
+<text x="42" y="74" font-family="Arial" font-size="22" font-weight="700" fill="#1F4A33">Your spending</text>
+<text x="42" y="134" font-family="Arial" font-size="40" font-weight="700" fill="#183F2C">₹12,480</text>
+<text x="42" y="163" font-family="Arial" font-size="15" fill="#779180">This month</text>
+<rect x="38" y="194" width="275" height="102" rx="20" fill="#E5F4E9"/>
+<path d="M61 265L98 239L137 250L182 216L218 236L290 209" stroke="#2A7550" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<rect x="38" y="320" width="84" height="55" rx="14" fill="#CDEFDC"/>
+<rect x="132" y="320" width="84" height="55" rx="14" fill="#F4E6B5"/>
+<rect x="226" y="320" width="87" height="55" rx="14" fill="#DCEEE4"/>
+</g>
+<g transform="translate(525 267) rotate(10 140 210)">
+<rect width="290" height="399" rx="32" fill="#163F2D"/>
+<rect x="12" y="12" width="266" height="375" rx="23" fill="#FBFFFB"/>
+<text x="35" y="63" font-family="Arial" font-size="20" font-weight="700" fill="#204D36">Where it adds up</text>
+<circle cx="145" cy="191" r="87" fill="#C7E9D1"/>
+<path d="M145 104A87 87 0 0 1 218 237L145 191Z" fill="#317956"/>
+<path d="M218 237A87 87 0 0 1 79 249L145 191Z" fill="#7ABA91"/>
+<circle cx="145" cy="191" r="42" fill="#FBFFFB"/>
+<text x="145" y="198" font-family="Arial" font-size="20" text-anchor="middle" fill="#194731">42%</text>
+<rect x="36" y="307" width="218" height="12" rx="6" fill="#D5EBDD"/>
+<rect x="36" y="329" width="176" height="12" rx="6" fill="#E1EFE5"/>
+<rect x="36" y="351" width="137" height="12" rx="6" fill="#E1EFE5"/>
+</g>
+</svg>
